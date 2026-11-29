@@ -43,6 +43,7 @@
 | [0875-koko-eating-bananas](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0973-k-closest-points-to-origin) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0994-rotting-oranges](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0994-rotting-oranges) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1046-last-stone-weight](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1046-last-stone-weight) |
@@ -156,6 +157,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0621-task-scheduler) |
 | [0740-delete-and-earn](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0740-delete-and-earn) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1331-rank-transform-of-an-array](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1331-rank-transform-of-an-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1386-cinema-seat-allocation](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1386-cinema-seat-allocation) |
@@ -325,6 +327,7 @@
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0560-subarray-sum-equals-k) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1140-stone-game-ii](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1140-stone-game-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1872-stone-game-viii](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1872-stone-game-viii) |
