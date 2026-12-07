@@ -10,6 +10,7 @@
 | [0039-combination-sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0056-merge-intervals) |
@@ -153,6 +154,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0049-group-anagrams) |
 | [0133-clone-graph](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0133-clone-graph) |
 | [0141-linked-list-cycle](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0142-linked-list-cycle-ii) |
@@ -184,6 +186,7 @@
 | [0020-valid-parentheses](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0049-group-anagrams) |
 | [0131-palindrome-partitioning](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0131-palindrome-partitioning) |
 | [0316-remove-duplicate-letters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0316-remove-duplicate-letters) |
 | [0678-valid-parenthesis-string](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0678-valid-parenthesis-string) |
@@ -414,6 +417,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0056-merge-intervals) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0295-find-median-from-data-stream) |
