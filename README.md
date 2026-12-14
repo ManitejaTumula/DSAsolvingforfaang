@@ -19,6 +19,7 @@
 | [0074-search-a-2d-matrix](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0090-subsets-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0130-surrounded-regions) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0162-find-peak-element) |
@@ -156,6 +157,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0133-clone-graph) |
 | [0141-linked-list-cycle](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0142-linked-list-cycle-ii) |
@@ -241,6 +243,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0547-number-of-provinces) |
