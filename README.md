@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -387,6 +388,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0015-3sum) |
 | [0141-linked-list-cycle](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0142-linked-list-cycle-ii) |
@@ -401,6 +403,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0055-jump-game) |
 | [0316-remove-duplicate-letters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0316-remove-duplicate-letters) |
 | [0410-split-array-largest-sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0410-split-array-largest-sum) |
