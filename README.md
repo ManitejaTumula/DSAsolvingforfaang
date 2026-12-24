@@ -12,6 +12,7 @@
 | [0036-valid-sudoku](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0051-n-queens) |
@@ -133,6 +134,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0131-palindrome-partitioning) |
@@ -390,6 +392,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0015-3sum) |
+| [0042-trapping-rain-water](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0143-reorder-list) |
@@ -490,6 +493,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0143-reorder-list) |
 | [0316-remove-duplicate-letters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0316-remove-duplicate-letters) |
 | [0496-next-greater-element-i](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0496-next-greater-element-i) |
@@ -502,6 +506,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0042-trapping-rain-water) |
 | [0316-remove-duplicate-letters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0316-remove-duplicate-letters) |
 | [0496-next-greater-element-i](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0739-daily-temperatures) |
