@@ -165,6 +165,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0036-valid-sudoku](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0128-longest-consecutive-sequence) |
@@ -196,6 +197,7 @@
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0032-longest-valid-parentheses) |
@@ -227,6 +229,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
