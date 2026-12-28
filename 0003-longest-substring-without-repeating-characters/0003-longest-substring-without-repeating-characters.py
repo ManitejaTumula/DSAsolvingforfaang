@@ -7,9 +7,8 @@ class Solution:
             while s[r] in seen:
                 seen.remove(s[l])
                 l+=1
-            if s[r] not in seen:
-                seen.add(s[r])
-                cl=r-l+1
+            seen.add(s[r])
+            cl=r-l+1
             ml=max(ml,cl)
         return ml
 
