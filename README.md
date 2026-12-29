@@ -174,6 +174,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0202-happy-number) |
 | [0347-top-k-frequent-elements](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0347-top-k-frequent-elements) |
+| [0424-longest-repeating-character-replacement](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0560-subarray-sum-equals-k) |
@@ -204,6 +205,7 @@
 | [0049-group-anagrams](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0049-group-anagrams) |
 | [0131-palindrome-partitioning](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0131-palindrome-partitioning) |
 | [0316-remove-duplicate-letters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0316-remove-duplicate-letters) |
+| [0424-longest-repeating-character-replacement](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -230,6 +232,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0424-longest-repeating-character-replacement) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
