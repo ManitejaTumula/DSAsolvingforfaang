@@ -178,6 +178,7 @@
 | [0496-next-greater-element-i](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0621-task-scheduler) |
 | [0740-delete-and-earn](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0740-delete-and-earn) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -206,6 +207,7 @@
 | [0131-palindrome-partitioning](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0131-palindrome-partitioning) |
 | [0316-remove-duplicate-letters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0316-remove-duplicate-letters) |
 | [0424-longest-repeating-character-replacement](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -233,6 +235,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0567-permutation-in-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -408,6 +411,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0202-happy-number) |
 | [0295-find-median-from-data-stream](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0295-find-median-from-data-stream) |
+| [0567-permutation-in-string](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0876-middle-of-the-linked-list) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
