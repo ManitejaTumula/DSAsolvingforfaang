@@ -31,6 +31,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0200-number-of-islands) |
+| [0209-minimum-size-subarray-sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0238-product-of-array-except-self) |
@@ -234,6 +235,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0567-permutation-in-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -362,6 +364,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0238-product-of-array-except-self) |
 | [0410-split-array-largest-sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0410-split-array-largest-sum) |
 | [0525-contiguous-array](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0525-contiguous-array) |
@@ -384,6 +387,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0540-single-element-in-a-sorted-array) |
