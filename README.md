@@ -381,6 +381,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0704-binary-search) |
@@ -715,4 +716,8 @@
 | [0182-duplicate-emails](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0183-customers-who-never-order) |
 | [0197-rising-temperature](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0197-rising-temperature) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
