@@ -186,6 +186,7 @@
 | [1331-rank-transform-of-an-array](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1331-rank-transform-of-an-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1386-cinema-seat-allocation](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1386-cinema-seat-allocation) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1796-second-largest-digit-in-a-string) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -215,6 +216,7 @@
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1143-longest-common-subsequence](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1143-longest-common-subsequence) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1796-second-largest-digit-in-a-string) |
 | [1927-sum-game](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/1927-sum-game) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/ManitejaTumula/DSAsolvingforfaang/tree/master/2213-longest-substring-of-one-repeating-character) |
